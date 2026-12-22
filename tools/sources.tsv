@@ -1,0 +1,5 @@
+# The files of the repository each page was written from, and the commit it was last reviewed at:
+# page <TAB> commit <TAB> paths, space-separated. `tools/check.py --stale` lists the pages whose files changed since.
+Home	6882ab9	README.md
+Installing	6882ab9	README.md docs/dm858-boot.md docs/dm858-fel-from-stock.md kernel/sunxi/gel/do_extract.sh kernel/sunxi/emmc-install.sh
+The-main-screen	6882ab9	docs/ui.md docs/accuracy.md src/meter/src/app/text.rs src/meter/ui/rail.slint src/meter/ui/reading.slint src/meter/ui/section.slint src/meter/ui/keys.slint
