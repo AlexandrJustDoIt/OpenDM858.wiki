@@ -50,7 +50,6 @@ The function keys measure what they are named for, and **SHIFT** before a key pi
 | Continuity | continuity | the diode test |
 | Capacitance | capacitance | the sensor function |
 | Frequency | frequency | period |
-| **2ND** | the second measurement | |
 
 The others:
 

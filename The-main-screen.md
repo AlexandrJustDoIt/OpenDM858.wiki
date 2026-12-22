@@ -77,7 +77,6 @@ One of these shows at a time:
 - ***Histogram*:** how often each value came.
 - ***Statistics*:** the same readings in figures.
 - ***Limits*:** the limit test, which judges every reading against a low and a high limit.
-- ***2nd*:** a second measurement on the same input (below).
 
 The power functions add *Energy*, and the sensor function adds *Sensor*. At the right of the tabs the meter says how
 many readings it holds and over what time. *CLEAR* starts them again from none.
@@ -97,14 +96,6 @@ The bottom row picks what the meter measures. The key of the function in use is 
 | *DIODE* | a diode's forward voltage |
 | *FREQ* | frequency, or period |
 | *SENSOR* | temperature, or a sensor of your own |
-
-## A second measurement
-
-The *2nd* tab measures a second function on the same input, beside the main one: here an AC voltage and, in the
-tab, its frequency. The button at its left picks the second function, and *SWAP* exchanges the two. While a second
-measurement runs, its tab carries a dot.
-
-![An AC voltage of 50 V as the reading, and in the 2nd tab its frequency, 50 Hz, with its own trend](images/main-second.png)
 
 ## When there is no number
 
