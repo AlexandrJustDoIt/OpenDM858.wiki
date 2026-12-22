@@ -25,9 +25,10 @@ This needs no computer beyond one to copy a file.
 
 1. Download `OpenDM858Update.GEL` from the newest release on the
    [releases page](https://github.com/AlexandrJustDoIt/OpenDM858/releases).
-2. Copy it to the top folder of a USB stick. Leave room on the stick for the backups.
+2. Copy it to the top folder of a USB stick formatted as FAT32. Leave room on the stick for the backups.
 3. Plug the stick into the meter while it runs the stock software.
-4. Start the stock software's own update, as for a Rigol update file. It finds the file on the stick.
+4. Start the stock software's own update, in its system settings, as for an update from Rigol. It finds the file on
+   the stick.
 5. Wait. The screen shows the progress up to 100 %, then the meter restarts by itself into OpenDM858.
 
 **Keep what the install leaves on the stick.** These files are the way back if something goes wrong:
@@ -93,7 +94,6 @@ The steps in full, with what can go wrong, are in
 | OpenDM858 at every power-on | In OpenDM858's settings: *System → Starts with: OpenDM858*. |
 | The stock at every power-on | In OpenDM858's settings: *System → Starts with: Stock*. |
 
-*Starts with* is a complete choice. *OpenDM858* also puts its fast loader in place, and *Stock* hands the loader
-back to the stock one from its backup.
+[Choosing what boots](Choosing-what-boots) explains this choice, and the way back to the stock software.
 
-Once OpenDM858 runs, later versions install from its own settings, under *Updates*.
+**See also:** [First steps](First-steps), [Updating](Updating), [Choosing what boots](Choosing-what-boots)

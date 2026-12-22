@@ -3,3 +3,8 @@
 Home	6882ab9	README.md
 Installing	6882ab9	README.md docs/dm858-boot.md docs/dm858-fel-from-stock.md kernel/sunxi/gel/do_extract.sh kernel/sunxi/emmc-install.sh
 The-main-screen	6882ab9	docs/ui.md docs/accuracy.md src/meter/src/app/text.rs src/meter/ui/rail.slint src/meter/ui/reading.slint src/meter/ui/section.slint src/meter/ui/keys.slint
+Choosing-what-boots	6882ab9	src/meter/src/app/boot.rs docs/dm858-boot.md kernel/sunxi/emmc-install.sh restore-stock
+Updating	6882ab9	src/meter/src/app/ota.rs src/meter/src/app/update.rs src/meter/src/serve.rs docs/dm858-boot.md
+First-steps	6882ab9	src/meter/src/input/panel.rs src/meter/src/input/gesture.rs src/meter/src/app/wiring.rs docs/ui.md
+Network	6882ab9	src/meter/src/net.rs src/meter/src/app/network.rs src/meter/src/app/settings.rs kernel/sunxi/config.fragment
+Remote-UI	6882ab9	src/meter/src/serve.rs src/meter/src/app/remote_access.rs docs/ui.md

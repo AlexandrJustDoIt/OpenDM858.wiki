@@ -35,12 +35,21 @@ The meter reads its model from its own factory data, as the stock software does.
 **Getting started**
 
 - [Installing](Installing): the ways to put OpenDM858 on the meter, and what is backed up first.
+- [First steps](First-steps): a first measurement, the touch screen, the front panel's keys, switching off.
+- [Updating](Updating): over the network, from a USB stick, from a browser.
+- [Choosing what boots](Choosing-what-boots): OpenDM858 or the stock software, and the way back to either.
 
 **Measuring**
 
 - [The main screen](The-main-screen): the reading, what stands beside it, and the controls around it.
 
-The manual describes the newest OpenDM858. A meter that lacks something described here needs an update.
+**Network and remote**
+
+- [Network](Network): a cable, Wi-Fi, and who can reach the meter.
+- [Remote UI](Remote-UI): the meter's screen in a web browser.
+
+The manual describes OpenDM858 as it is being developed. If your meter lacks something described here, it comes with
+an update, now or with the next release.
 
 ## The state of the project
 
