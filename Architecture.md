@@ -29,7 +29,7 @@ computer and on the meter.
 ## The way of a reading
 
 ```mermaid
-flowchart LR
+flowchart TD
     J["Jacks"] --> R["Relays, divider, shunts"]
     R --> C["HY3131: converter"]
     C -->|"SPI"| H["src/hal: counts, calibration"]
@@ -48,8 +48,8 @@ flowchart LR
    how it was made, and flags for all that may be wrong with it.
 5. A reading is never changed afterwards. It goes into the memory, and everything else reads it from there.
 
-So the screen, a program and a log always show the same number. *REL* and the limits are applied to what is shown, not
-to what is kept.
+So the screen, a program and a log all start from the same number. *REL* and the limits are applied to what is shown,
+not to what is kept.
 
 The rules in detail are in the
 [notes on the measurement core](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-measurement.md).
