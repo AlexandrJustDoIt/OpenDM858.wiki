@@ -13,3 +13,11 @@ Measuring-current	6882ab9	src/meter/src/app/help.rs docs/datasheet/Rigol_DM858_S
 Measuring-power	6882ab9	src/meter/src/app/help.rs src/meter/src/app/text.rs src/dmm/src/core/energy.rs docs/components/DCPower.md
 Temperature-and-sensors	6882ab9	src/hal/src/dm858/sensor.rs src/dmm/src/core/sensor.rs src/meter/src/app/settings.rs
 User-sensors	6882ab9	src/meter/src/app/usens.rs src/dmm/src/core/curve.rs src/meter/ui/point.slint
+Trend-histogram-and-statistics	6882ab9	src/meter/src/app/trend.rs src/dmm/src/core/stats.rs src/meter/ui/section.slint
+Limit-test	6882ab9	src/meter/src/app/limit_test.rs src/meter/src/app/limit_sound.rs src/meter/ui/section.slint
+Math	6882ab9	src/dmm/src/core/math.rs src/dmm/src/core/instrument.rs
+Files-and-logging	6882ab9	src/dmm/src/core/csv.rs src/meter/src/app/files.rs src/meter/src/app/logger.rs src/meter/src/app/stick_files.rs
+The-curtain	6882ab9	src/meter/ui/curtain.slint src/meter/src/app/messages.rs src/meter/src/app/sheet.rs src/meter/src/ui/layout.rs
+Settings	6882ab9	src/meter/src/app/settings.rs src/meter/src/app/pickers.rs src/meter/src/keyboard.rs src/meter/src/theme.rs
+Calibration	6882ab9	src/meter/src/app/calibration.rs src/hal/src/dm858/calibration.rs
+Accuracy-and-resolution	6882ab9	src/dmm/src/accuracy.rs src/dmm/src/warmup.rs docs/accuracy.md docs/resolution.md

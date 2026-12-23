@@ -48,6 +48,20 @@ The meter reads its model from its own factory data, as the stock software does.
 - [Temperature and sensors](Temperature-and-sensors): thermocouples, RTDs, thermistors.
 - [User sensors](User-sensors): pressure, humidity or anything else, in its own unit.
 
+**Working with readings**
+
+- [Trend, histogram and statistics](Trend-histogram-and-statistics): the readings over time, by value and in figures.
+- [Limit test](Limit-test): PASS or FAIL for part after part.
+- [Math](Math): the difference from a reference, decibels, highest and lowest.
+- [Files and logging](Files-and-logging): every reading in a file, pictures of the screen.
+
+**The meter**
+
+- [The curtain](The-curtain): switches, status and messages.
+- [Settings](Settings): every section, and typing a value.
+- [Calibration](Calibration): what the meter reads by, and points of your own.
+- [Accuracy and resolution](Accuracy-and-resolution): what the figure with the ± means.
+
 **Network and remote**
 
 - [Network](Network): a cable, Wi-Fi, and who can reach the meter.

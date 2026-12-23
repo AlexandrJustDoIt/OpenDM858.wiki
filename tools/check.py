@@ -195,6 +195,12 @@ def check_rules(pages, rep):
                     rep.say(f"{p.name}:{n}", f"a line of {len(raw)} characters (prose wraps at {LINE_MAX})")
 
 
+def plain(text):
+    """`text` with its `\\u{2019}` escapes read and its apostrophes straight, so a page may write either."""
+    text = re.sub(r"\\u\{([0-9a-fA-F]+)\}", lambda m: chr(int(m.group(1), 16)), text)
+    return text.replace("\u2019", "'")
+
+
 def repo_texts(repo, ref):
     """Every string of the meter's sources at `ref`, one a line."""
     code, tar = git(repo, "archive", "--format=tar", ref, *TEXT_DIRS, binary=True)
@@ -206,13 +212,13 @@ def repo_texts(repo, ref):
             if member.isfile() and member.name.endswith((".rs", ".slint")):
                 src = t.extractfile(member).read().decode("utf-8", "replace")
                 out.extend(m.group(1) for m in re.finditer(r'"((?:[^"\\\n]|\\.)*)"', src))
-    return "\n".join(out)
+    return plain("\n".join(out))
 
 
 def check_labels(pages, repo, ref, rep):
     texts = repo_texts(repo, ref)
     for p in pages.values():
-        for n, phrase in p.italics:
+        for n, phrase in ((n, plain(t)) for n, t in p.italics):
             for part in re.split(r"\s+→\s+", phrase):
                 pieces = [part] if part in texts else re.split(r":\s+", part)
                 for piece in pieces:

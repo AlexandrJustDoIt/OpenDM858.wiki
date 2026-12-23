@@ -16,12 +16,13 @@ From left to right:
 - **The rate:** *SLOW*, *MEDIUM* or *FAST*. A slower rate measures longer for each reading, so the value is
   steadier and shows more digits. The meter starts at *MEDIUM*.
 - **In the middle,** small signs for what is connected (the network, a USB stick), and a short bar: the handle of
-  the curtain. Pull it down, or tap it, for the switches and status you reach for often.
+  [the curtain](The-curtain). Pull it down, or tap it, for the switches and status you reach for often.
 - ***REL*** makes the reading on show the zero: from then on the meter shows the difference from it. A second tap
   switches it off.
 - ***MATH*** opens a list of what the read-out can show in place of the plain reading: decibels (*DB*, *DBM*), or
-  the lowest, highest or average reading so far (*MIN*, *MAX*, *AVERAGE*). *NONE* returns to the plain reading.
-- **The last button** opens the settings.
+  the lowest, highest or average reading so far (*MIN*, *MAX*, *AVERAGE*). *NONE* returns to the plain reading. See
+  [Math](Math).
+- **The last button** opens the [settings](Settings).
 
 ![The ranges of DC volts in a list under the range button, AUTO chosen](images/main-range-list.png)
 
@@ -41,7 +42,8 @@ To its left the meter says how far the reading can be trusted. In the picture ab
 | + 1 count | An allowance of OpenDM858's own at *MEDIUM* and *FAST*, which the data sheet does not cover. |
 | 1 year | The data sheet's figures hold for a year after calibration. |
 
-The figure holds in a room of 18 to 28 °C; the meter cannot check that for you.
+The figure holds in a room of 18 to 28 °C; the meter cannot check that for you. [Accuracy and
+resolution](Accuracy-and-resolution) tells more about it.
 
 When the specification cannot hold, a word in the warning colour takes its place and says why:
 
@@ -52,14 +54,19 @@ When the specification cannot hold, a word in the warning colour takes its place
 | *Uncalibrated* | The meter has no calibration for this range. |
 | *Beyond calibration* | The reading lies past the points the range was calibrated at. |
 | *Overload* | The input is more than the range takes. |
-| *No spec* | The data sheet gives no figure for this reading, for example a very small AC voltage. |
+| *Too small* | A capacitance is below what the range can tell. |
+| *Low input* | The input is too small for this range's figures: under 5 % of it for AC, 10 % for a capacitance. |
+| *Needs REL* | A capacitance: the figures hold only with *REL* on. |
+| *Out of band* | The frequency is outside 20 Hz to 100 kHz. |
+| *No spec* | The data sheet gives no figure, for example for a temperature. |
 
 At the foot of the card stands what belongs to the function in use:
 
 - **DC volts:** the input's resistance in effect, as *Input* with its value. Over it, *Peaks over range* warns
   that the input swings further than the range takes, though its average fits.
 - **Resistance:** *4W*, lit while the meter measures with four wires. A tap switches between two and four.
-- **DC power:** *SENSE*, lit while the volts are read at the load itself.
+- **DC power:** *SENSE*, lit while the volts are read [at the load
+  itself](Measuring-power#the-volts-at-the-load-itself).
 - **Decibels:** *SET 0 dB* makes the level on show the reference.
 - **Frequency and period:** one is the reading and the other stands beside it. A tap on it swaps them.
 
@@ -76,9 +83,10 @@ One of these shows at a time:
 - ***Trend*:** the readings over time, with their average, spread, highest and lowest.
 - ***Histogram*:** how often each value came.
 - ***Statistics*:** the same readings in figures.
-- ***Limits*:** the limit test, which judges every reading against a low and a high limit.
+- ***Limits*:** the [limit test](Limit-test), which judges every reading against a low and a high limit.
 
-The power functions add *Energy*, and the sensor function adds *Sensor*. At the right of the tabs the meter says how
+The first three have [a page of their own](Trend-histogram-and-statistics). The power functions add *Energy*, and the
+sensor function adds *Sensor*. At the right of the tabs the meter says how
 many readings it holds and over what time. *CLEAR* starts them again from none.
 
 ## The function keys
@@ -89,13 +97,15 @@ The bottom row picks what the meter measures. The key of the function in use is 
 |---|---|
 | *DCV*, *ACV* | DC and AC voltage |
 | *DCI*, *ACI* | DC and AC current |
-| *DCW*, *ACW* | DC and AC power |
+| *DCW*, *ACW* | [DC and AC power](Measuring-power) |
 | *RES* | resistance, with two wires or four |
 | *CAP* | capacitance |
 | *CONT* | continuity, with a beep |
 | *DIODE* | a diode's forward voltage |
 | *FREQ* | frequency, or period |
-| *SENSOR* | temperature, or a sensor of your own |
+| *SENSOR* | [temperature](Temperature-and-sensors), or a [sensor of your own](User-sensors) |
+
+[Measurement functions](Measurement-functions) goes through all of them.
 
 ## When there is no number
 
