@@ -73,6 +73,14 @@ The meter reads its model from its own factory data, as the stock software does.
 - [Troubleshooting](Troubleshooting): what to do when something is not as it should be.
 - [Safety and disclaimer](Safety-and-disclaimer): the instrument's limits, and what is not promised.
 
+**Developers**
+
+- [Building from source](Building-from-source): the application, the kernel and the update file.
+- [Development workflow](Development-workflow): tests, trying a build, sending a change.
+- [Architecture](Architecture): the parts, and the way of a reading.
+- [Engineering notes](Engineering-notes): every note in the repository's `docs`.
+- [Maintaining the documentation](Maintaining-the-documentation): how this manual is kept right.
+
 The manual describes OpenDM858 as it is being developed. If your meter lacks something described here, it comes with
 an update, now or with the next release.
 

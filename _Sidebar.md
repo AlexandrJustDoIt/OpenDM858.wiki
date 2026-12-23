@@ -40,3 +40,11 @@
 
 - [Troubleshooting](Troubleshooting)
 - [Safety and disclaimer](Safety-and-disclaimer)
+
+**Developers**
+
+- [Building from source](Building-from-source)
+- [Development workflow](Development-workflow)
+- [Architecture](Architecture)
+- [Engineering notes](Engineering-notes)
+- [Maintaining the documentation](Maintaining-the-documentation)
