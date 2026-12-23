@@ -4,7 +4,7 @@ meter's own updater.
 
 > **Warning:** installing replaces the software your meter starts. The stock system and the meter's own data are
 > kept, and the stock can be brought back, but the risk is yours. Read the
-> [disclaimer](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/README.md#disclaimer) first.
+> [disclaimer](Safety-and-disclaimer) first.
 
 ## What an install changes
 
@@ -82,8 +82,8 @@ kernel/sunxi/fel-boot.sh                           # a build of your own
 IMG=opendm858-boot.img kernel/sunxi/fel-boot.sh    # or a release, started as an installed meter starts it
 ```
 
-The steps in full, with what can go wrong, are in
-[Launching and booting OpenDM858 over FEL](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-fel-from-stock.md).
+The steps in full, with what can go wrong, are in [Launching and booting OpenDM858 over
+FEL](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-fel-from-stock.md).
 
 ## Starting OpenDM858 afterwards
 
