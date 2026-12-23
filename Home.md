@@ -42,6 +42,11 @@ The meter reads its model from its own factory data, as the stock software does.
 **Measuring**
 
 - [The main screen](The-main-screen): the reading, what stands beside it, and the controls around it.
+- [Measurement functions](Measurement-functions): every function: its leads, its ranges, what to watch for.
+- [Measuring current](Measuring-current): the meter in the circuit, and the fuse.
+- [Measuring power](Measuring-power): watts, the volts at the load, energy over time.
+- [Temperature and sensors](Temperature-and-sensors): thermocouples, RTDs, thermistors.
+- [User sensors](User-sensors): pressure, humidity or anything else, in its own unit.
 
 **Network and remote**
 

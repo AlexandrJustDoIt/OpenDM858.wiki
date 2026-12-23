@@ -10,6 +10,11 @@
 **Measuring**
 
 - [The main screen](The-main-screen)
+- [Measurement functions](Measurement-functions)
+- [Measuring current](Measuring-current)
+- [Measuring power](Measuring-power)
+- [Temperature and sensors](Temperature-and-sensors)
+- [User sensors](User-sensors)
 
 **Network and remote**
 
