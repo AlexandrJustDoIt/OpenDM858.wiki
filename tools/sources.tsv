@@ -21,3 +21,6 @@ The-curtain	6882ab9	src/meter/ui/curtain.slint src/meter/src/app/messages.rs src
 Settings	6882ab9	src/meter/src/app/settings.rs src/meter/src/app/pickers.rs src/meter/src/keyboard.rs src/meter/src/theme.rs
 Calibration	6882ab9	src/meter/src/app/calibration.rs src/hal/src/dm858/calibration.rs
 Accuracy-and-resolution	6882ab9	src/dmm/src/accuracy.rs src/dmm/src/warmup.rs docs/accuracy.md docs/resolution.md
+Remote-control-with-SCPI	6882ab9	docs/scpi.md src/dmm/src/scpi src/remote/src
+Troubleshooting	6882ab9	src/meter/src/app/text.rs src/meter/src/app/update.rs src/meter/src/app/files.rs src/meter/src/app/overlay.rs src/meter/src/ota.rs kernel/sunxi/initramfs.sh docs/dm858-display.md
+Safety-and-disclaimer	6882ab9	README.md docs/datasheet/Rigol_DM858_Series_Data_Sheet_EN.pdf src/meter/src/app/help.rs LICENSE

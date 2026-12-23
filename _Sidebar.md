@@ -34,3 +34,9 @@
 
 - [Network](Network)
 - [Remote UI](Remote-UI)
+- [Remote control with SCPI](Remote-control-with-SCPI)
+
+**Help**
+
+- [Troubleshooting](Troubleshooting)
+- [Safety and disclaimer](Safety-and-disclaimer)

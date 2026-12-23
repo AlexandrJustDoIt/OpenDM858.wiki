@@ -66,6 +66,12 @@ The meter reads its model from its own factory data, as the stock software does.
 
 - [Network](Network): a cable, Wi-Fi, and who can reach the meter.
 - [Remote UI](Remote-UI): the meter's screen in a web browser.
+- [Remote control with SCPI](Remote-control-with-SCPI): the meter driven by a program.
+
+**Help**
+
+- [Troubleshooting](Troubleshooting): what to do when something is not as it should be.
+- [Safety and disclaimer](Safety-and-disclaimer): the instrument's limits, and what is not promised.
 
 The manual describes OpenDM858 as it is being developed. If your meter lacks something described here, it comes with
 an update, now or with the next release.
@@ -76,7 +82,7 @@ OpenDM858 is experimental. It measures with the meter's own factory calibration 
 calibrated reference, but it is not a calibrated instrument and nothing here is a claim about its accuracy. What has
 been verified, and what is still open, is listed in the
 [repository's status](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/README.md#status). Read the
-[disclaimer](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/README.md#disclaimer) before installing.
+[disclaimer](Safety-and-disclaimer) before installing.
 
 ## Getting it, and getting help
 

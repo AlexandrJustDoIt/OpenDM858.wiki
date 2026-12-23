@@ -1,0 +1,44 @@
+# The examples of Remote-control-with-SCPI: a command, and after a tab what a query answers (a regular expression).
+# Against a simulated meter with 1.5 V on its input:
+#   opendm858 --serve 127.0.0.1:8092 --scpi 127.0.0.1:5125
+#   curl -H 'Origin: http://127.0.0.1:8092' --data-binary 'input 1.5' http://127.0.0.1:8092/cmd
+#   python3 tools/check.py --scpi 127.0.0.1:5125
+*RST
+*IDN?	RIGOL TECHNOLOGIES,DM858E?,[^,]*,OpenDM858 .*
+MEAS:VOLT:DC?	\+1\.50\d+E\+00
+CONF:VOLT:DC 10
+SAMP:COUN 10
+VOLT:DC:NPLC 0.4
+CALC:AVER:STAT ON
+READ?	(\+1\.\d+E\+00,){9}\+1\.\d+E\+00
+CALC:AVER:ALL?	\+1\.\d+E\+00,\+\d\.\d+E[+-]\d\d,\+1\.\d+E\+00,\+1\.\d+E\+00
+SAMP:COUN 1
+CALC:LIM:UPP 1.2
+CALC:LIM:LOW 1
+CALC:LIM:STAT ON
+READ?	\+1\.\d+E\+00
+STAT:QUES:COND?	\+4096
+CALC:LIM:UPP 4
+CALC:LIM:LOW 3
+READ?	\+1\.\d+E\+00
+STAT:QUES:COND?	\+2048
+CALC:LIM:STAT OFF
+CONF:VOLT:DC AUTO
+CONF:VOLT:AC
+CONF?	"VOLT:AC .*
+CONF:CURR:DC
+CONF?	"CURR .*
+CONF:CURR:AC
+CONF?	"CURR:AC .*
+CONF:RES
+CONF?	"RES .*
+CONF:FRES
+CONF?	"FRES .*
+CONF:CAP
+CONF?	"CAP .*
+CONF:FREQ
+CONF?	"FREQ .*
+CONF:TEMP TC,K
+CONF?	"TEMP TC,K.*
+SYST:ERR?	\+0,"No error"
+SYST:LOC
