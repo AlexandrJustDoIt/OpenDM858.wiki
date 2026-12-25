@@ -11,7 +11,7 @@ How a reading comes about, and how good it is.
 | [The measurement core](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-measurement.md) | What a reading is, the rates, settling, autorange, the filter, limits and statistics |
 | [Accuracy](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/accuracy.md) | The data sheet's tables, when they hold, and what the meter adds to them |
 | [Resolution](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/resolution.md) | How many digits each range shows at each rate, and why |
-| [Reference measurements](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-reference-measurements.md) | Readings next to a calibrated multimeter |
+| [Reference measurements](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-reference-measurements.md) | Readings next to another multimeter |
 | [Power](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/components/DCPower.md) | How the chip measures volts and amps at once, and the power functions built on that |
 | [To do](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/todo.md) | What is known to be open in the measuring part |
 

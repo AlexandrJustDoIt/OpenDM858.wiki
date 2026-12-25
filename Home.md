@@ -86,10 +86,9 @@ an update, now or with the next release.
 
 ## The state of the project
 
-OpenDM858 is experimental. It measures with the meter's own factory calibration and has been checked against a
-calibrated reference, but it is not a calibrated instrument and nothing here is a claim about its accuracy. What has
-been verified, and what is still open, is listed in the
-[repository's status](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/README.md#status). Read the
+OpenDM858 is experimental. It measures with the meter's own factory calibration, but it is not a calibrated instrument
+and nothing here is a claim about its accuracy. What is still open is in the project's
+[to-do list](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/todo.md). Read the
 [disclaimer](Safety-and-disclaimer) before installing.
 
 ## Getting it, and getting help
