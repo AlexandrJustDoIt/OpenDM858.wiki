@@ -36,7 +36,7 @@ Processor, screen, storage and clock.
 
 | Note | What it covers |
 |---|---|
-| [The kernel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-kernel.md) | Mainline Linux on this board |
+| [The kernel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-kernel.md) | Mainline Linux on this board, and the Wi-Fi and Ethernet adapters |
 | [The display](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-display.md) | From the frame in memory to the panel, and the open question of black screens |
 | [The stock's display setup](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-stock-disp.md) | The values read from the stock system |
 | [The panel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/components/LCD.md) | How its colours were measured and corrected |
