@@ -71,9 +71,9 @@ The script's own header describes every command.
 
 ## Trying it without installing
 
-OpenDM858 can run from the meter's memory alone. Nothing is written, and switching the meter off and on brings back
-whatever was installed. This needs a computer with the project's tools, a USB cable to the meter, and the meter on
-the network:
+OpenDM858 can run from the meter's memory alone. Nothing is installed: switching the meter off and on brings back what
+was there. Only its settings stay in the meter's storage. This needs a computer with the project's tools, a USB cable to
+the meter, and the meter on the network with the stock software running:
 
 ```
 adb connect <meter>:55555

@@ -11,8 +11,9 @@ software's loader. Put in the USB stick you installed from, which holds one, and
 [Choosing what boots](Choosing-what-boots#going-back-to-the-stock-software).
 
 **It shows nothing, and its page does not open in a browser either.** Switch it off, wait ten seconds and switch it on.
-If that changes nothing, and an update was interrupted, a computer can start the meter over USB: see [If the power fails
-during an update](Updating#if-the-power-fails-during-an-update).
+If that changes nothing, and the power failed during an update, connect the meter to a Linux computer by USB and run
+`lsusb` there. If the list has a device `1f3a:efe8`, the computer can start the meter. If not, only the serial console
+inside the case is left. See [If the power fails during an update](Updating#if-the-power-fails-during-an-update).
 
 ## The screen is dark
 

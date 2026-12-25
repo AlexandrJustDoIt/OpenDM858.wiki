@@ -63,13 +63,22 @@ The meter then asks *Install this update?* on its screen, as for the other ways.
 
 ## If the power fails during an update
 
-The update is written so that the meter still starts afterwards: the version before, the new one, or the stock
-software. If the stock software starts, [return to OpenDM858](Choosing-what-boots#going-back-to-opendm858) or run the
-update again.
+**Leave the meter switched on until it has restarted by itself.** Before the new version is written, a power cut changes
+nothing: the meter starts the version it had. Afterwards it starts the new one. Two moments in between are different.
 
-One moment is the exception. For a few thousandths of a second, while the first part of a new loader is written, a
-power cut leaves a meter that shows nothing and waits for help over USB. It is not lost: a computer can start it
-again. The [boot notes](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-boot.md#updating-opendm858)
-explain how. To be safe, do not switch the meter off until it has restarted by itself.
+**While the new version is written,** the meter holds no whole version of OpenDM858. What it does after a power cut then
+depends on its loader, the first program it runs:
+
+- With OpenDM858's own loader, which an installation normally puts in, the meter shows nothing any more when it is
+  switched on. It can be reached only over the serial console inside its case. Nobody has brought a meter back that way
+  yet.
+- With Rigol's loader it starts the stock software. [Install OpenDM858 again](Installing) from there.
+
+**While the first part of a new loader is written,** which takes a few thousandths of a second, a power cut leaves a
+meter that shows nothing and waits for help over USB. A computer can start it with `fel-boot.sh`, as in [Trying it
+without installing](Installing#trying-it-without-installing). Then run the update again.
+
+The [boot notes](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-boot.md#updating-opendm858) have
+the details of both.
 
 **See also:** [Installing](Installing), [Choosing what boots](Choosing-what-boots), [Network](Network)

@@ -46,6 +46,9 @@ The processor of the meter can be started over USB, straight into memory. Nothin
 on, and what was there before starts. The way there, with the cable and the commands, is in the [guide to starting over
 USB](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-fel-from-stock.md).
 
+The way there leads through the stock's loader. A meter that starts with OpenDM858's own does not follow the command to
+wait on USB, so set [*Starts with*](Choosing-what-boots) to *Stock* first.
+
 A normal build started this way still writes its settings to the meter's storage. For tests make a copy that cannot
 write there:
 

@@ -69,7 +69,9 @@ The script is part of every [release](https://github.com/AlexandrJustDoIt/OpenDM
 Two things decide what starts. The **loader** is the first program the meter runs. Rigol's loader can start either
 system. OpenDM858's own is much faster, but starts only OpenDM858. The **boot flags** tell Rigol's loader which of
 the two systems to start. *Starts with* sets both together, in an order that leaves a meter that starts one system
-or the other even if the power fails half way.
+or the other even if the power fails half way. The exception is the few thousandths of a second in which the first part
+of the loader is written: the meter then waits for a computer to start it over USB, as [after an interrupted
+update](Updating#if-the-power-fails-during-an-update).
 
 The details are in the
 [boot notes](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-boot.md).

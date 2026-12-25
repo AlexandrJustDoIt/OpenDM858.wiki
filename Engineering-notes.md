@@ -36,8 +36,8 @@ Processor, screen, storage and clock.
 
 | Note | What it covers |
 |---|---|
-| [The kernel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-kernel.md) | Mainline Linux on this board, and the Wi-Fi and Ethernet adapters |
-| [The display](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-display.md) | From the frame in memory to the panel, and the open question of black screens |
+| [The kernel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-kernel.md) | Why mainline Linux, what is on the board and what drives it, and the USB network adapters |
+| [The display](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-display.md) | From the frame in memory to the panel, and the black screens |
 | [The stock's display setup](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-stock-disp.md) | The values read from the stock system |
 | [The panel](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/components/LCD.md) | How its colours were measured and corrected |
 | [The storage](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858-storage.md) | The partitions, and what is in them |
@@ -64,7 +64,7 @@ The screen, and control by programs.
 |---|---|
 | [The UI](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/ui.md) | The model, the screens, touch, the settings, the scripts, and how to add a screen |
 | [SCPI](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/scpi.md) | Connecting, behaviour, and every command |
-| [The project's beginnings](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858.md) | The goals, and how the port started |
+| [The project at a glance](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/dm858.md) | What works, how the code is laid out, what the stock software taught, and what is open |
 | [The release notes](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/ReleasePreview.md) | The text of the current release |
 
 ## Data sheets
