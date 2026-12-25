@@ -156,13 +156,16 @@ def check_link(p, n, target, pages, names, repo, ref, rep):
     if target.startswith(REPO_URL + "/wiki/"):
         rep.say(where, f"a wiki page is linked by its name, not its URL: {target}")
         return
-    m = re.match(re.escape(REPO_URL) + r"/(?:blob|tree)/([^/]+)/([^#?]+)", target)
+    m = re.match(re.escape(REPO_URL) + r"/(?:blob|tree)/([^/]+)/([^#?]+)(?:#(.+))?", target)
     if m:
-        branch, path = m.group(1), m.group(2)
+        branch, path, frag = m.groups()
         if branch != "develop":
             rep.say(where, f"repo links go to develop: {target}")
         elif repo and git(repo, "cat-file", "-e", f"{ref}:{path}")[0] != 0:
             rep.say(where, f"not in the repo at {ref}: {path}")
+        elif repo and frag and path.endswith(".md"):
+            if frag not in Page(path, git(repo, "show", f"{ref}:{path}")[1]).anchors:
+                rep.say(where, f"no such heading in the repo's {path}: #{frag}")
         return
     if re.match(r"^[a-z][a-z0-9+.-]*://", target):
         return  # an outside link: not fetched

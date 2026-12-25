@@ -29,8 +29,8 @@ python3 tools/check.py --repo ../OpenDM858 --ref origin/develop
 They find:
 
 - links, anchors and pictures that lead nowhere, and pages missing from the sidebar;
-- links into the repository to files that are not there, and notes in `docs` that [Engineering notes](Engineering-notes)
-  lacks;
+- links into the repository to files or headings that are not there, and notes in `docs` that
+  [Engineering notes](Engineering-notes) lacks;
 - words in italics that the meter does not show;
 - private addresses, and wording that goes out of date.
 

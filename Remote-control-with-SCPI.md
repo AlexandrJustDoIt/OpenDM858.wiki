@@ -136,8 +136,7 @@ programs, *Commands* in *Network → Programs* switches to the language of the H
 
 ## Trying it without a meter
 
-OpenDM858 runs on a Linux computer with a simulated input and answers the same commands. After
-[building it](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/README.md#getting-started), start it with
-`opendm858 --serve` and connect to `127.0.0.1`, port 5025.
+OpenDM858 runs on a Linux computer with a simulated input and answers the same commands. [Start it
+there](Building-from-source#trying-the-application-on-a-computer), and connect to `127.0.0.1`, port 5025.
 
 **See also:** [Network](Network), [Files and logging](Files-and-logging)
