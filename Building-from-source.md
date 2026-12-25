@@ -4,13 +4,14 @@ input.
 
 ## Trying the application on a computer
 
-This needs only Rust. The version is pinned in the repository, and `rustup` fetches it by itself.
+This needs only [Rust](https://rustup.rs) and a C compiler. The version of Rust is pinned in the repository, and
+`rustup` fetches it by itself.
 
 ```sh
 git clone https://github.com/AlexandrJustDoIt/OpenDM858.git
 cd OpenDM858
 git switch develop
-cargo run --release -p opendm858 -- --serve
+cargo run -p opendm858 -- --serve
 ```
 
 Open the address it prints in a browser: that is the meter, with a simulated input. Type `input 5` in the command box to
