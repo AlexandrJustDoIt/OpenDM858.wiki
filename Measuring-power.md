@@ -77,7 +77,7 @@ Rigol gives no specification for power, so the meter shows none. To get the best
 its own once: in the settings, *Calibration*, then *Power*. This matters most from the 1 A range up, where the readings
 are otherwise off by a small fixed current.
 
-What has been checked against other instruments, and what has not, is in the project's [notes on
+What has been checked, and what has not, is in the project's [notes on
 power](https://github.com/AlexandrJustDoIt/OpenDM858/blob/develop/docs/components/DCPower.md). Still open there are DC
 currents above 5 A, AC currents from the 1 A range up, and AC loads whose power factor is far from 1.
 
