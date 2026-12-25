@@ -20,7 +20,7 @@ is unpacked into memory at the start, and the application draws straight to the 
 | `src/render` | A canvas of pixels, and the writer of PNG files |
 | `src/meter` | The application: the screens, the settings, the files, updates, and the page in a browser |
 | `kernel/sunxi` | The kernel, the loader, the system in memory, and the installers |
-| `restore-stock` | The kit that brings the stock software's loader back |
+| `utilities` | Tools beside the firmware: `restore-stock`, the kit that brings the stock software's loader back |
 | `docs` | The [engineering notes](Engineering-notes) |
 
 `src/hal` and `src/dmm` know nothing of the screen. This is what lets the same measuring code run in tests, on a

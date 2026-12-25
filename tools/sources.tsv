@@ -1,10 +1,10 @@
 # The files of the repository each page was written from, and the commit it was last reviewed at:
 # page <TAB> commit <TAB> paths, space-separated. `tools/check.py --stale` lists the pages whose files changed since.
-Home	6882ab9	README.md
-Installing	6882ab9	README.md docs/dm858-boot.md docs/dm858-fel-from-stock.md kernel/sunxi/gel/do_extract.sh kernel/sunxi/emmc-install.sh
+Home	b954174	README.md
+Installing	b954174	README.md docs/dm858-boot.md docs/dm858-fel-from-stock.md kernel/sunxi/gel/do_extract.sh kernel/sunxi/emmc-install.sh
 The-main-screen	6882ab9	docs/ui.md docs/accuracy.md src/meter/src/app/text.rs src/meter/ui/rail.slint src/meter/ui/reading.slint src/meter/ui/section.slint src/meter/ui/keys.slint
-Choosing-what-boots	6882ab9	src/meter/src/app/boot.rs docs/dm858-boot.md kernel/sunxi/emmc-install.sh restore-stock
-Updating	6882ab9	src/meter/src/app/ota.rs src/meter/src/app/update.rs src/meter/src/serve.rs docs/dm858-boot.md
+Choosing-what-boots	b954174	src/meter/src/app/boot.rs docs/dm858-boot.md kernel/sunxi/emmc-install.sh utilities/restore-stock
+Updating	b954174	src/meter/src/app/ota.rs src/meter/src/app/update.rs src/meter/src/serve.rs docs/dm858-boot.md
 First-steps	6882ab9	src/meter/src/input/panel.rs src/meter/src/input/gesture.rs src/meter/src/app/wiring.rs docs/ui.md
 Network	6882ab9	src/meter/src/net.rs src/meter/src/app/network.rs src/meter/src/app/settings.rs kernel/sunxi/config.fragment
 Remote-UI	6882ab9	src/meter/src/serve.rs src/meter/src/app/remote_access.rs docs/ui.md
@@ -23,9 +23,9 @@ Calibration	6882ab9	src/meter/src/app/calibration.rs src/hal/src/dm858/calibrati
 Accuracy-and-resolution	6882ab9	src/dmm/src/accuracy.rs src/dmm/src/warmup.rs docs/accuracy.md docs/resolution.md
 Remote-control-with-SCPI	6882ab9	docs/scpi.md src/dmm/src/scpi src/remote/src
 Troubleshooting	6882ab9	src/meter/src/app/text.rs src/meter/src/app/update.rs src/meter/src/app/files.rs src/meter/src/app/overlay.rs src/meter/src/ota.rs kernel/sunxi/initramfs.sh docs/dm858-display.md
-Safety-and-disclaimer	6882ab9	README.md docs/datasheet/Rigol_DM858_Series_Data_Sheet_EN.pdf src/meter/src/app/help.rs LICENSE
+Safety-and-disclaimer	b954174	README.md docs/datasheet/Rigol_DM858_Series_Data_Sheet_EN.pdf src/meter/src/app/help.rs LICENSE
 Building-from-source	6882ab9	docs/dm858-build.md kernel/sunxi/setup-host.sh src/meter/src/main.rs rust-toolchain.toml
 Development-workflow	6882ab9	.github/workflows/ci.yml src/meter/src/script.rs src/meter/build.sh kernel/sunxi/test-image.sh kernel/sunxi/README.md
-Architecture	6882ab9	Cargo.toml docs/dm858-measurement.md docs/dm858-boot.md docs/ui.md
-Engineering-notes	6882ab9	docs
+Architecture	b954174	Cargo.toml docs/dm858-measurement.md docs/dm858-boot.md docs/ui.md
+Engineering-notes	b954174	docs
 Maintaining-the-documentation	6882ab9	src/meter/build.sh

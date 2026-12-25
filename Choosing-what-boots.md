@@ -28,8 +28,8 @@ USB stick, and writes nothing until it has found a good copy. If it says that it
 
 1. Look for the stick you installed from. It holds `opendm858-stock-loader.img`. Plug it in and tap *Stock* again.
 2. Without that file, download `dm858-stock-loader.img` from the project's
-   [restore kit](https://github.com/AlexandrJustDoIt/OpenDM858/tree/develop/restore-stock). It is Rigol's loader as
-   it comes on these meters. Copy it to the top folder of a USB stick **under the name
+   [restore kit](https://github.com/AlexandrJustDoIt/OpenDM858/tree/develop/utilities/restore-stock). It is Rigol's
+   loader as it comes on these meters. Copy it to the top folder of a USB stick **under the name
    `opendm858-stock-loader.img`**, plug the stick in and tap *Stock* again.
 
 The meter checks the file before it uses it, and keeps a copy for the next time.
